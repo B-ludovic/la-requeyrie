@@ -14,7 +14,10 @@ export default function App() {
 
   useEffect(() => {
     const stored = localStorage.getItem('lang')
-    if (stored) i18n.changeLanguage(stored)
+    if (stored) {
+      i18n.changeLanguage(stored)
+      document.documentElement.lang = stored
+    }
   }, [i18n])
 
   return (

@@ -1,5 +1,5 @@
 import { useTranslation } from "react-i18next";
-import styles from "./Nav.module.css";
+import styles from "../styles/Nav.module.css"
 
 const LANGS = ['fr', 'en', 'it', 'es', 'nl'] as const
 type Lang = typeof LANGS[number]
