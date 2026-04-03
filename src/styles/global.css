@@ -1,0 +1,78 @@
+/* ─── Design Tokens ─────────────────────────────────────────── */
+:root {
+  --c-bg:        #F8F5F0;
+  --c-surface:   #FFFFFF;
+  --c-text:      #1A1612;
+  --c-muted:     #7A7268;
+  --c-accent:    #B85C38;
+  --c-accent-dk: #8C3F22;
+  --c-border:    rgba(26, 22, 18, 0.1);
+  --c-border-md: rgba(26, 22, 18, 0.18);
+
+  --f-display: 'DM Serif Display', Georgia, serif;
+  --f-body:    'Instrument Sans', system-ui, sans-serif;
+
+  --nav-h: 64px;
+  --max-w: 1200px;
+  --gutter: clamp(1.25rem, 5vw, 3rem);
+}
+
+/* ─── Reset ──────────────────────────────────────────────────── */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; -webkit-font-smoothing: antialiased; }
+
+body {
+  font-family: var(--f-body);
+  background: var(--c-bg);
+  color: var(--c-text);
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+img { display: block; max-width: 100%; }
+a { color: inherit; text-decoration: none; }
+button { font-family: inherit; cursor: pointer; border: none; background: none; }
+
+/* ─── Utilities ──────────────────────────────────────────────── */
+.container {
+  width: 100%;
+  max-width: var(--max-w);
+  margin-inline: auto;
+  padding-inline: var(--gutter);
+}
+
+.section { padding-block: clamp(4rem, 10vw, 7rem); }
+
+.label {
+  display: block;
+  font-size: 0.68rem;
+  font-weight: 500;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--c-accent);
+  margin-bottom: 1.25rem;
+}
+
+.display {
+  font-family: var(--f-display);
+  font-size: clamp(2.4rem, 5vw, 4rem);
+  line-height: 1.08;
+  color: var(--c-text);
+  font-weight: 400;
+}
+
+.display em {
+  font-style: italic;
+  color: var(--c-accent);
+}
+
+/* ─── Fade-in on scroll ──────────────────────────────────────── */
+.reveal {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.65s ease, transform 0.65s ease;
+}
+.reveal.visible {
+  opacity: 1;
+  transform: none;
+}
