@@ -5,6 +5,7 @@ import Hero from './components/Hero'
 import Apartments from './components/Apartments'
 import Reviews from './components/Reviews'
 import Location from './components/Location'
+import Around from './components/Around'
 import Legal from './components/Legal'
 import Footer from './components/Footer'
 import { useTranslation } from 'react-i18next'
@@ -28,6 +29,7 @@ export default function App() {
         <Apartments />
         <Reviews />
         <Location />
+        <Around />
         <Legal />
       </main>
       <Footer />

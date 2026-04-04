@@ -30,6 +30,9 @@ export default function Nav() {
           <a href="#localisation">{t("nav_location")}</a>
         </li>
         <li>
+          <a href="#alentours">{t("nav_around")}</a>
+        </li>
+        <li>
           <a href="#mentions">{t("nav_legal")}</a>
         </li>
       </ul>
