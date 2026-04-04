@@ -34,7 +34,7 @@ npm run preview  # prévisualiser le build
 
 ```
 src/
-├── components/       # Nav, Hero, Apartments, Reviews, Location, Legal, Footer
+├── components/       # Nav, Hero, Apartments, Reviews, Location, Around, Legal, Footer
 ├── hooks/
 │   └── useReveal.ts  # animation fade-in au scroll (IntersectionObserver)
 ├── i18n/
@@ -43,18 +43,25 @@ src/
 └── styles/           # CSS Modules par composant + global.css
 
 public/
-└── images/           # 📷 photos des appartements et du domaine
+├── images/           # 📷 photos des appartements, alentours et domaine
+├── favicon.svg       # médaillon La Requeyrie
+├── sitemap.xml
+├── robots.txt
+└── llms.txt          # contexte pour les crawlers IA
 ```
 
 ---
 
 ## ✨ Fonctionnalités
 
-- 🌍 **5 langues** — switcher dans la nav, langue persistée en localStorage
+- 🌍 **5 langues** — switcher dans la nav, langue persistée en localStorage et dans l'URL (`?lang=en`)
 - 🖼 **Carrousel** par appartement avec navigation par flèches et points
 - 🎞 **Animations au scroll** — fade-in sur chaque section
 - 📐 **CSS subgrid** — alignement des cards appartements
+- 🗺 **Section Alentours** — POIs, restaurants et La Table de La Requeyrie
+- 🔗 **Lien actif dans la nav** — indicateur animé de la section visible
 - 🍪 **Aucun cookie** — pas de traceur tiers, localStorage fonctionnel uniquement
+- 🔍 **SEO complet** — JSON-LD, hreflang, sitemap, robots.txt, llms.txt, og-image
 
 ---
 
@@ -68,9 +75,13 @@ public/
 
 ---
 
+## 🌐 Déploiement
+
+Site déployé sur **Vercel** — [larequeyrie.fr](https://larequeyrie.fr)
+
 ## 📅 Réservations
 
-Toutes les réservations sont gérées via [Booking.com](https://www.booking.com/hotel/fr/la-requeyrie.fr.html).
+Toutes les réservations sont gérées via [Booking.com](https://www.booking.com/hotel/fr/la-requeyrie.fr.html?aid=2285040).
 
 ---
 
