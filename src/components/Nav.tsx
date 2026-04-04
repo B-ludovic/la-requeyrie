@@ -33,6 +33,13 @@ export default function Nav() {
   const handleLang = (lang: Lang) => {
     i18n.changeLanguage(lang);
     localStorage.setItem("lang", lang);
+    const url = new URL(window.location.href);
+    if (lang === "fr") {
+      url.searchParams.delete("lang");
+    } else {
+      url.searchParams.set("lang", lang);
+    }
+    window.history.replaceState({}, "", url.toString());
   };
 
   return (

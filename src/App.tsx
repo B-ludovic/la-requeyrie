@@ -14,10 +14,14 @@ export default function App() {
   const { i18n } = useTranslation()
 
   useEffect(() => {
+    const params = new URLSearchParams(window.location.search)
+    const urlLang = params.get('lang')
     const stored = localStorage.getItem('lang')
-    if (stored) {
-      i18n.changeLanguage(stored)
-      document.documentElement.lang = stored
+    const lang = urlLang || stored
+    if (lang) {
+      i18n.changeLanguage(lang)
+      document.documentElement.lang = lang
+      if (urlLang) localStorage.setItem('lang', urlLang)
     }
   }, [i18n])
 
