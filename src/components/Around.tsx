@@ -66,8 +66,8 @@ const POIS: { id: string; url: string; category: Category; image: string }[] = [
 const RESTAURANTS: { id: string; url: string; image: string }[] = [
   {
     id: "res1",
-    url: "https://www.restaurantrobo.fr/",
-    image: "/images/restaurant-bouilhac.jpg",
+    url: "https://www.hotel-restau-archambeau.com/",
+    image: "/images/restaurant-archambeau.webp",
   },
   {
     id: "res2",
