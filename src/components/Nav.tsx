@@ -1,3 +1,4 @@
+import { useEffect } from "react";
 import { useTranslation } from "react-i18next";
 import styles from "../styles/Nav.module.css";
 
@@ -7,10 +8,13 @@ type Lang = (typeof LANGS)[number];
 export default function Nav() {
   const { t, i18n } = useTranslation();
 
+  useEffect(() => {
+    document.documentElement.lang = i18n.language;
+  }, [i18n.language]);
+
   const handleLang = (lang: Lang) => {
     i18n.changeLanguage(lang);
     localStorage.setItem("lang", lang);
-    document.documentElement.lang = lang;
   };
 
   return (
