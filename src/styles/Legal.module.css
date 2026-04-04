@@ -1,5 +1,6 @@
 .section {
   background: var(--c-bg);
+  padding-block: clamp(4rem, 10vw, 7rem);
 }
 
 .inner {
@@ -37,6 +38,12 @@
   font-size: 0.85rem;
   color: var(--c-muted);
   line-height: 1.8;
+}
+
+.block p a {
+  font-weight: 600;
+  color: var(--c-text);
+  text-decoration: none;
 }
 
 @media (max-width: 768px) {

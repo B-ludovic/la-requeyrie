@@ -45,8 +45,10 @@
 
 .credits {
   font-size: 0.72rem;
-  color: rgba(248, 245, 240, 0.3);
+  font-weight: 600;
+  color: rgba(248, 245, 240, 0.55);
   letter-spacing: 0.06em;
+  text-decoration: none;
 }
 
 @media (max-width: 640px) {

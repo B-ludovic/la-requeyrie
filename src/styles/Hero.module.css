@@ -6,7 +6,7 @@
   padding-top: var(--nav-h);
   padding-inline: var(--gutter);
   background-color: var(--c-bg);
-  background-image: url('https://images.unsplash.com/photo-1568605114967-8130f3a36994?w=1600&q=80');
+  background-image: url('/images/domain.png');
   background-size: cover;
   background-position: center;
   position: relative;

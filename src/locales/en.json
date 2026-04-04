@@ -79,10 +79,10 @@
   "legal_p1": "This website is published by Magalie and Thierry Barbery, private non-professional hosts under European consumer protection regulations. La Requeyrie, Montignac-Lascaux, 24290 Dordogne, France.",
   "legal_p2": "As private hosts registered on Booking.com, they are not subject to the same legal obligations as professional accommodation providers. However, your rights are protected by Booking.com.",
   "legal_h2": "Design & Development",
-  "legal_p3": "Website designed and developed by l'échoppe du code. No advertising cookies or third-party trackers are used. Saving your language preference (localStorage) is strictly functional and exempt from GDPR consent.",
+  "legal_p3": "Website designed and developed by <echoppe>l'échoppe du code</echoppe>. No advertising cookies or third-party trackers are used. Saving your language preference (localStorage) is strictly functional and exempt from GDPR consent.",
   "legal_h3": "Reservations",
   "legal_p4": "All reservations are managed exclusively via Booking.com. This showcase website does not collect any personal data and does not process any financial transactions.",
   "footer_tagline": "Montignac-Lascaux, Dordogne",
   "footer_booking": "Book on Booking.com",
-  "footer_credits": "Design: l'échoppe du code"
+  "footer_credits": "Design: <echoppe>l'échoppe du code</echoppe>"
 }

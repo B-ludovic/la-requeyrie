@@ -1,5 +1,6 @@
 .section {
   background: var(--c-surface);
+  padding-block: clamp(4rem, 10vw, 7rem);
 }
 
 .grid {
@@ -48,6 +49,7 @@
 .imageWrapper {
   overflow: hidden;
   aspect-ratio: 3 / 4;
+  border: 1px solid var(--c-border-md);
 }
 
 .imageWrapper img {

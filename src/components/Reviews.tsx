@@ -1,3 +1,4 @@
+import type { RefObject } from "react";
 import { useTranslation } from "react-i18next";
 import { useReveal } from "../hooks/useReveal";
 import styles from "../styles/Reviews.module.css";
@@ -13,7 +14,7 @@ function ReviewCard({ id }: { id: (typeof REVIEWS)[number] }) {
 
   return (
     <article
-      ref={ref as React.RefObject<HTMLElement>}
+      ref={ref as RefObject<HTMLElement>}
       className={`${styles.card} reveal`}
     >
       <p className={styles.text}>{t(`${id}_text`)}</p>
@@ -36,7 +37,7 @@ export default function Reviews() {
     <section className={styles.section} id="avis">
       <div className="container">
         <header
-          ref={ref as React.RefObject<HTMLElement>}
+          ref={ref as RefObject<HTMLElement>}
           className={`${styles.header} reveal`}
         >
           <span className="label">{t("reviews_label")}</span>

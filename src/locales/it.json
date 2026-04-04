@@ -79,10 +79,10 @@
   "legal_p1": "Questo sito è pubblicato da Magalie e Thierry Barbery, host privati non professionisti ai sensi delle normative europee sulla tutela dei consumatori. La Requeyrie, Montignac-Lascaux, 24290 Dordogna, Francia.",
   "legal_p2": "In quanto host privati registrati su Booking.com, non sono soggetti agli stessi obblighi legali delle strutture ricettive professionali. Tuttavia, i vostri diritti sono tutelati da Booking.com.",
   "legal_h2": "Design e sviluppo",
-  "legal_p3": "Sito progettato e sviluppato da l'échoppe du code. Non vengono utilizzati cookie pubblicitari o traccianti di terze parti. La memorizzazione della preferenza linguistica (localStorage) è strettamente funzionale ed esente dal consenso del Garante della Privacy (GDPR/CNIL).",
+  "legal_p3": "Sito progettato e sviluppato da <echoppe>l'échoppe du code</echoppe>. Non vengono utilizzati cookie pubblicitari o traccianti di terze parti. La memorizzazione della preferenza linguistica (localStorage) è strettamente funzionale ed esente dal consenso del Garante della Privacy (GDPR/CNIL).",
   "legal_h3": "Prenotazioni",
   "legal_p4": "Tutte le prenotazioni sono gestite esclusivamente tramite Booking.com. Questo sito vetrina non raccoglie dati personali e non elabora transazioni finanziarie.",
   "footer_tagline": "Montignac-Lascaux, Dordogna",
   "footer_booking": "Prenota su Booking.com",
-  "footer_credits": "Design: l'échoppe du code"
+  "footer_credits": "Design: <echoppe>l'échoppe du code</echoppe>"
 }

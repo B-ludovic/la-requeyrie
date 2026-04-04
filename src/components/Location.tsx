@@ -1,3 +1,4 @@
+import type { RefObject } from 'react'
 import { useTranslation } from 'react-i18next'
 import { useReveal } from '../hooks/useReveal'
 import styles from '../styles/Location.module.css'
@@ -16,12 +17,12 @@ export default function Location() {
         <div className={styles.grid}>
 
           <div className={styles.left}>
-            <header ref={refHeader as React.RefObject<HTMLElement>} className={`reveal`}>
+            <header ref={refHeader as RefObject<HTMLElement>} className={`reveal`}>
               <span className="label">{t('loc_label')}</span>
               <h2 className="display">{t('loc_title')}</h2>
             </header>
 
-            <div ref={refText as React.RefObject<HTMLElement>} className={`${styles.text} reveal`}>
+            <div ref={refText as RefObject<HTMLElement>} className={`${styles.text} reveal`}>
               <p>{t('loc_p1')}</p>
               <p>{t('loc_p2')}</p>
 
@@ -33,9 +34,9 @@ export default function Location() {
             </div>
           </div>
 
-          <div ref={refImage as React.RefObject<HTMLElement>} className={`${styles.imageWrapper} reveal`}>
+          <div ref={refImage as RefObject<HTMLElement>} className={`${styles.imageWrapper} reveal`}>
             <img
-              src="https://images.unsplash.com/photo-1566438480900-0609be27a4be?w=800&q=80"
+              src="/images/montignac.jpeg"
               alt="Périgord Noir"
             />
           </div>
