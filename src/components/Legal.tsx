@@ -10,7 +10,7 @@ export default function Legal() {
   return (
     <section className={styles.section} id="mentions">
       <div className="container">
-        <div ref={ref as RefObject<HTMLElement>} className={`${styles.inner} reveal`}>
+        <div ref={ref as unknown as RefObject<HTMLDivElement>} className={`${styles.inner} reveal`}>
           <header className={styles.header}>
             <span className="label">{t('legal_label')}</span>
             <h2 className="display">{t('legal_title')}</h2>

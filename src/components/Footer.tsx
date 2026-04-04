@@ -25,7 +25,7 @@ export default function Footer() {
         </a>
 
         <a
-          href="mailto:thierrybarberi@icloud.com"
+          href="mailto:contact@larequeyrie.fr"
           className={styles.contact}
         >
           Contact: Thierry Barbery

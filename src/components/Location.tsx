@@ -22,7 +22,7 @@ export default function Location() {
               <h2 className="display">{t('loc_title')}</h2>
             </header>
 
-            <div ref={refText as RefObject<HTMLElement>} className={`${styles.text} reveal`}>
+            <div ref={refText as unknown as RefObject<HTMLDivElement>} className={`${styles.text} reveal`}>
               <p>{t('loc_p1')}</p>
               <p>{t('loc_p2')}</p>
 
@@ -34,7 +34,7 @@ export default function Location() {
             </div>
           </div>
 
-          <div ref={refImage as RefObject<HTMLElement>} className={`${styles.imageWrapper} reveal`}>
+          <div ref={refImage as unknown as RefObject<HTMLDivElement>} className={`${styles.imageWrapper} reveal`}>
             <img
               src="/images/montignac.jpeg"
               alt="Périgord Noir"
