@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://la-requeyrie.fr/sitemap.xml
+Sitemap: https://larequeyrie.fr/sitemap.xml
