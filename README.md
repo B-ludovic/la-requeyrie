@@ -79,9 +79,13 @@ public/
 
 Site déployé sur **Vercel** — [larequeyrie.fr](https://larequeyrie.fr)
 
+## 📬 Email
+
+Adresse `exemple@example.fr` configurée via **ImprovMX** (redirection vers la boîte personnelle des propriétaires).
+
 ## 📅 Réservations
 
-Toutes les réservations sont gérées via [Booking.com](https://www.booking.com/hotel/fr/la-requeyrie.fr.html?aid=2285040).
+Toutes les réservations sont gérées via Booking.com
 
 ---
 
