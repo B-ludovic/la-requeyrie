@@ -16,6 +16,7 @@ import {
   VolumeX,
   ChevronLeft,
   ChevronRight,
+  Flower2,
 } from "lucide-react";
 import type { LucideIcon } from "lucide-react";
 import { useReveal } from "../hooks/useReveal";
@@ -37,6 +38,7 @@ const AMENITY_ICONS: Record<string, LucideIcon> = {
   am_pmi: Accessibility,
   am_garden: Leaf,
   am_sound: VolumeX,
+  am_outdoor: Flower2,
 };
 
 const APARTMENTS = [
@@ -54,9 +56,9 @@ const APARTMENTS = [
       "am_parking",
       "am_bbq",
       "am_terrace",
+      "am_outdoor",
       "am_kitchen",
       "am_bath",
-      "am_pmi",
       "am_garden",
     ],
   },
@@ -74,7 +76,7 @@ const APARTMENTS = [
       "am_wifi",
       "am_parking",
       "am_bbq",
-      "am_terrace",
+      "am_outdoor",
       "am_kitchen",
       "am_bath",
       "am_garden",
@@ -94,7 +96,7 @@ const APARTMENTS = [
       "am_wifi",
       "am_parking",
       "am_bbq",
-      "am_terrace",
+      "am_outdoor",
       "am_kitchen",
       "am_bath",
       "am_garden",

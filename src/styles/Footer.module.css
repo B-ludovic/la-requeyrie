@@ -43,6 +43,19 @@
   border-color: var(--c-bg);
 }
 
+.contact {
+  font-size: 0.78rem;
+  font-weight: 500;
+  color: rgba(248, 245, 240, 0.7);
+  text-decoration: none;
+  letter-spacing: 0.04em;
+  transition: color 0.2s;
+}
+
+.contact:hover {
+  color: var(--c-bg);
+}
+
 .credits {
   font-size: 0.72rem;
   font-weight: 600;

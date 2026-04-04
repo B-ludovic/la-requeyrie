@@ -7,6 +7,30 @@
   margin-bottom: 3.5rem;
 }
 
+.subsection {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  margin-bottom: 3.5rem;
+}
+
+.subsection:last-child {
+  margin-bottom: 0;
+}
+
+.subsectionHeader {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  font-size: 0.78rem;
+  font-weight: 500;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--c-muted);
+  padding-bottom: 1rem;
+  border-bottom: 1px solid var(--c-border);
+}
+
 .grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
@@ -114,9 +138,148 @@
   text-shadow: 0 1px 4px rgba(0, 0, 0, 0.55);
 }
 
+/* ─── Table de La Requeyrie ──────────────────────────────────── */
+.tableCard {
+  display: grid;
+  grid-template-columns: 1fr 1.4fr;
+  border: 1px solid var(--c-border);
+  background: var(--c-surface);
+  overflow: hidden;
+}
+
+.tableImg {
+  position: relative;
+  overflow: hidden;
+}
+
+.tableImg img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.7s ease;
+}
+
+.tableCard:hover .tableImg img {
+  transform: scale(1.04);
+}
+
+.tableContent {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  padding: 2.5rem;
+}
+
+.tableLabel {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  align-self: flex-start;
+  font-size: 0.65rem;
+  font-weight: 500;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--c-accent);
+  background: rgba(184, 92, 56, 0.08);
+  border: 1px solid rgba(184, 92, 56, 0.2);
+  padding: 4px 12px;
+  border-radius: 2px;
+}
+
+.tableTitle {
+  font-family: var(--f-display);
+  font-size: clamp(1.6rem, 3vw, 2.2rem);
+  font-weight: 400;
+  color: var(--c-text);
+  line-height: 1.1;
+}
+
+.tableDesc {
+  font-size: 0.95rem;
+  color: var(--c-muted);
+  line-height: 1.8;
+  max-width: 480px;
+}
+
+.tableDivider {
+  height: 1px;
+  background: var(--c-border);
+  margin-block: 0.25rem;
+}
+
+.tableMenus {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+
+.tableMenus li {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  font-size: 0.88rem;
+  color: var(--c-text);
+  font-weight: 500;
+}
+
+.tableMenuDot {
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: var(--c-accent);
+  flex-shrink: 0;
+}
+
+.tableMeta {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  margin-top: 0.25rem;
+}
+
+.tableMetaItem {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.5rem;
+  font-size: 0.82rem;
+  color: var(--c-muted);
+  line-height: 1.5;
+}
+
+.tableMetaItem svg {
+  flex-shrink: 0;
+  margin-top: 2px;
+  color: var(--c-accent);
+}
+
+.tableDate {
+  align-self: flex-start;
+  font-size: 0.72rem;
+  font-weight: 500;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--c-muted);
+  margin-top: auto;
+  padding-top: 1rem;
+  border-top: 1px solid var(--c-border);
+  width: 100%;
+}
+
+/* ─── Responsive ─────────────────────────────────────────────── */
 @media (max-width: 1024px) {
   .grid {
     grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .tableCard {
+    grid-template-columns: 1fr;
+  }
+
+  .tableImg {
+    aspect-ratio: 16 / 9;
   }
 }
 

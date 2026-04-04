@@ -25,6 +25,13 @@ export default function Footer() {
         </a>
 
         <a
+          href="mailto:thierrybarberi@icloud.com"
+          className={styles.contact}
+        >
+          Contact: Thierry Barbery
+        </a>
+
+        <a
           href="https://www.lechoppeducode.com"
           target="_blank"
           rel="noopener noreferrer"

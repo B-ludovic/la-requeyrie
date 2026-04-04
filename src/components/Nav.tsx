@@ -15,8 +15,12 @@ export default function Nav() {
 
   return (
     <nav className={styles.nav}>
-      <a href="#" className={styles.brand}>
-        La Requeyrie
+      <a href="#" className={styles.brand} aria-label="Retour à l'accueil">
+        <span className={styles.medaillon}>
+          <span className={styles.la}>La</span>
+          <span className={styles.r}>R.</span>
+        </span>
+        <span className={styles.brandText}>La Requeyrie</span>
       </a>
 
       <ul className={styles.links}>
